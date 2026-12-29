@@ -311,6 +311,22 @@ nav.main{gap:18px}
  .lang-switch button{min-width:36px;padding:7px}
  .header-in .btn{padding:9px 12px;font-size:13.5px;white-space:nowrap}
 }
+
+/* 3D hero title: layered extrusion in deep teal, soft drop shadow, stays crisp */
+h1{color:#fff;text-wrap:balance;
+ text-shadow:1px 1px 0 #1d8a9c,2px 2px 0 #177487,3px 3px 0 #125f71,4px 4px 0 #0d4b5b,5px 5px 0 #083845,6px 6px 0 #052a35,0 16px 30px rgba(0,0,0,.5)}
+h1 em{color:#3fd4e6;
+ text-shadow:1px 1px 0 #0f6d7d,2px 2px 0 #0c5b6a,3px 3px 0 #094957,4px 4px 0 #063845,5px 5px 0 #042a35,6px 6px 0 #03202a,0 0 26px rgba(37,184,199,.35),0 16px 30px rgba(0,0,0,.5)}
+h2{text-wrap:balance}
+::selection{background:var(--amber);color:#231600}
+.eyebrow i{animation:live-dot 2.2s ease-in-out infinite}
+@keyframes live-dot{0%,100%{box-shadow:0 0 0 0 rgba(62,207,142,.55)}50%{box-shadow:0 0 0 6px rgba(62,207,142,0)}}
+@media(max-width:600px){
+ /* shallower extrusion on phones so every letter stays readable */
+ h1{text-shadow:1px 1px 0 #177487,2px 2px 0 #0d4b5b,3px 3px 0 #052a35,0 10px 20px rgba(0,0,0,.5)}
+ h1 em{text-shadow:1px 1px 0 #0c5b6a,2px 2px 0 #063845,3px 3px 0 #03202a,0 0 18px rgba(37,184,199,.3),0 10px 20px rgba(0,0,0,.5)}
+}
+@media(prefers-reduced-motion:reduce){.eyebrow i{animation:none}}
 </style>
 </head>
 <body>
