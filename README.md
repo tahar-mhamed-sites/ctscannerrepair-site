@@ -1,2 +1,1 @@
-# ctscannerrepair-site
-Geondotech Solutions — CT scanner repair, founded 2008
+# CTScannerRepair.comDomain for sale $1,995 via Afternic.
